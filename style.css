@@ -1,0 +1,22 @@
+body{
+    text-align: center;
+    background-color: antiquewhite;
+}
+li{
+    background-color: aqua;
+    margin-top: 10px;
+    list-style: none;
+    padding: 10px;
+    margin-right: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+button{
+    background-color: orange;
+}
+p{
+    color: red;
+}
+.hidden{
+    display: none;
+}
