@@ -45,7 +45,7 @@ function editItem(i){
 }
 
 editForm.addEventListener('submit',(e)=>{
-    e.preventDefault()
+        e.preventDefault()
 
     let valEdit = inpEdit.value.trim()
     data.splice(editId, 1, {ism: valEdit, age:20})
